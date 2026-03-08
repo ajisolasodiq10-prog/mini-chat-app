@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #93c587;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+}
+
+
+#messages li {
+  background: #3227d8;
+  color: #fff;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border-radius: 20px;
+  max-width: 75%;
+  position: relative;
+  word-wrap: break-word;
+}
+
+#messages li.user {
+  background: #4caf50;
+  align-self: flex-end;
+}
+
+.timestamp {
+  display: block;
+  font-size: 0.7em;
+  color: #aaa;
+  margin-top: 4px;
+  text-align: right;
+}
+
+
+#messageInput {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 1em;
+  margin-right: 10px;
+}
+
+#messageForm button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#messageForm button:hover {
+  background: #45a049;
+}
+
+#chatContainer {
+  display: flex;
+  flex-direction: column;
+  height: 90vh; /* or 100% of your desired area */
+  border: 1px solid #c01f1f;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#messages {
+  flex: 1; /* makes it take all remaining space */
+  overflow-y: auto; /* scroll when messages overflow */
+}
+
+#messageForm {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #333;
+  background: #1c1c1c;
+}
